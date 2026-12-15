@@ -119,7 +119,7 @@ The log shows every command sent to the light as hex.
 | Command | Bytes |
 | --- | --- |
 | Power | `01 <0/1>` |
-| Brightness | `02 <0-255>` |
+| Brightness | `02 <0-100>` |
 | Colour | `03 r g b 00 00 00` |
 | Effect | `07 <mode> <speed 0-100> <brightness 0-100> <palette…>` |
 | Music (mic) | `04 <mode 0-3>` |
