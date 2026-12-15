@@ -9,8 +9,9 @@ such as the **TONOR** microphone boom arm. These use DoHome `VC-BLELIGHT`
 controllers. No cloud and no phone app needed. Works with **HomeKit Bridge**,
 so the light shows up in Apple Home and Siri.
 
-## What's new in 0.2.0
+## What's new in 0.2
 
+- 0.2.1 adds an integration icon (Home Assistant 2026.3 and later).
 - Four music modes driven by the lamp's microphone, listed as light effects.
 - Fixed brightness: it's now sent as a 0-100 percentage.
 - The Bluetooth connection stays open and reconnects on the next command if the
