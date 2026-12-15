@@ -134,5 +134,6 @@ for the full details.
 ## Credits & license
 
 Protocol from [vclights](https://github.com/agustinprod/vclights) by agustinprod (MIT).
+Music modes, brightness fix and persistent connection by Michał Bielawski ([D3X](https://github.com/D3X/raingel-led-hass)).
 This integration is released under the [MIT License](LICENSE). It isn't
 affiliated with Raingel, DoHome or TONOR.
